@@ -10,7 +10,8 @@
    1. Design tokens (light) — change these to rebrand
 ------------------------------------------------------------------ */
 :root {
-  --desk:        #4ea568;   /* the surface the card sits on */
+--desk:
+    --desk:        #4ea568;      /* the surface the card sits on */
   --desk-2:      #233c39;
   --desk-dot:    rgba(255, 255, 255, .07);
   --desk-text:   #d8e7e2;
@@ -773,3 +774,12 @@ html:not(.js) .needs-js { display: none !important; }
   a { color: inherit; text-decoration: none; }
   h2, h3, h4 { break-after: avoid; }
 }
+   body {
+     background: linear-gradient(135deg, #4ea568, #2b4744);
+     background-attachment: fixed;
+   }
+
+   :root[data-theme="dark"] body {
+     background: linear-gradient(135deg, #0e1514, #1c3a2a);
+     background-attachment: fixed;
+   }
