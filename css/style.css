@@ -365,6 +365,15 @@ html:not(.js) .needs-js { display: none !important; }
 .wm-6 { font-family: var(--sans); font-weight: 600; font-size: 1rem; letter-spacing: .08em; border: 2px solid currentColor; padding: .3em .45em; }
 
 /* Resume */
+/* CV download (preview + PDF link) */
+.cv-download { display: grid; grid-template-columns: minmax(110px, 160px) 1fr; gap: 1.4rem; align-items: center; padding: 1.1rem; margin-bottom: 1.4rem; background: var(--card-2); border: 1px solid var(--line); border-radius: var(--radius-s); }
+.cv-download .block-title { margin-top: 0; }
+.cv-download p { margin-bottom: .7rem; }
+.cv-preview { display: block; border-radius: 6px; overflow: hidden; border: 1px solid var(--line-2); box-shadow: var(--shadow-sm); transition: transform .25s var(--ease); }
+.cv-preview:hover, .cv-preview:focus-visible { transform: translateY(-3px); }
+.cv-preview img { display: block; width: 100%; height: auto; }
+.cv-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+
 .resume-grid { display: grid; gap: 0 2.6rem; }
 .resume-grid .block-title { margin-top: 1.2rem; }
 .timeline { position: relative; padding-left: 1.5rem; }
@@ -686,7 +695,7 @@ html:not(.js) .needs-js { display: none !important; }
   .skip-link, .tabs, .needs-js, .card-notch, .site-foot, .contact-form, .filters, .filter-status,
   .lightbox, .work-open, .work-zoom, .stamp, .card-no, .profile-top, .quote, .helpful, .facts,
   .service-ico, .service-meta, .contact-aside > p, .profile-actions, .action-status, .p-note,
-  .work-desc { display: none !important; }
+  .work-desc, .cv-download { display: none !important; }
   .js .panel[role="tabpanel"][hidden] { display: block !important; }
   .js .panel { animation: none !important; }
   .js .skill-bar span { transform: none !important; }

@@ -1,0 +1,187 @@
+% ============================================================
+% CV - Ève Chabot-Veilleux
+% Compiler avec pdfLaTeX (Overleaf : Menu > Compiler = pdfLaTeX)
+% Compiler DEUX fois si le bandeau n'apparait pas au premier essai.
+%
+% PHOTO : téléverse une image carrée nommée photo.jpg dans le même
+% projet Overleaf. Sans ce fichier, un cercle « Photo » s'affiche.
+% ============================================================
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[top=1.5cm,bottom=1.3cm,left=1.8cm,right=1.8cm]{geometry}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% --- Palette ---
+\definecolor{dark}{HTML}{1F3D33}    % vert foncé (bandeau, titres)
+\definecolor{accent}{HTML}{2E9E6B}  % vert vif
+\definecolor{light}{HTML}{E3F3EB}   % vert très pâle (étiquettes)
+\definecolor{warm}{HTML}{F2A541}    % touche chaude (filet)
+\hypersetup{colorlinks=true, urlcolor=accent, linkcolor=accent}
+
+% --- Titres de section ---
+\titleformat{\section}
+  {\large\bfseries\scshape\color{dark}}
+  {}{0em}
+  {\colorbox{accent}{\strut\hspace{2.5pt}}\hspace{7pt}}
+  [\vspace{-0.55em}{\color{accent!45}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{0.9em}{0.8em}
+
+% --- Listes compactes avec puces colorées ---
+\setlist[itemize]{leftmargin=1.1em, itemsep=1pt, topsep=2pt, parsep=0pt,
+  label=\textcolor{accent}{\textbullet}}
+
+% --- Entrée : \entree{Titre}{Lieu}{Dates}{Précision} ---
+\newcommand{\entree}[4]{%
+  {\bfseries\color{dark}#1} \hfill {\small\bfseries\color{accent}#3}\\
+  {\small\color{gray}#2} \hfill {\small\color{gray}#4}\vspace{2pt}
+}
+
+% --- Étiquette de compétence ---
+\newcommand{\etiq}[1]{\colorbox{light}{\small\color{dark}\strut\,#1\,}\hspace{3pt}\allowbreak}
+
+\begin{document}
+
+% ======================== BANDEAU D'EN-TÊTE ========================
+\begin{tikzpicture}[remember picture, overlay]
+  % Fond du bandeau + filet décoratif
+  \fill[dark] (current page.north west) rectangle ([yshift=-4.6cm]current page.north east);
+  \fill[warm] ([yshift=-4.6cm]current page.north west) rectangle ([yshift=-4.72cm]current page.north east);
+  % Forme décorative discrète
+  \fill[accent, opacity=0.35] ([xshift=-6cm]current page.north east) -- (current page.north east)
+    -- ([yshift=-4.6cm]current page.north east) -- cycle;
+
+  % Nom, titre et coordonnées
+  \node[anchor=north west, text width=13cm, text=white] at
+    ([xshift=1.8cm,yshift=-0.95cm]current page.north west) {%
+    {\fontsize{26}{28}\selectfont\bfseries Ève Chabot-Veilleux}\\[5pt]
+    {\large\color{warm}\bfseries Action climatique \ \textbullet\ \ Développement communautaire }\\[9pt]
+    {\small
+    \faEnvelope\ \href{mailto:evechabotveilleux@gmail.com}{\color{white}evechabotveilleux@gmail.com}\quad
+    \faPhone\ 581-991-2498\\[2pt]
+    \faMapMarker*\ Québec (Québec)\quad
+    \faGithub\ \href{https://evechabotv.github.io}{\color{white}evechabotv.github.io}\quad
+    \faLinkedin\ \href{https://linkedin.com/in/eve-chabot-veilleux}{\color{white}eve-chabot-veilleux}}
+  };
+
+  % Photo (cercle) ou espace réservé
+  \coordinate (photo) at ([xshift=-3.6cm,yshift=-2.4cm]current page.north east);
+  \IfFileExists{photo.jpg}{%
+    \begin{scope}
+      \clip (photo) circle (1.5cm);
+      \node at (photo) {\includegraphics[width=3cm]{photo.jpg}};
+    \end{scope}
+  }{%
+    \fill[accent!35] (photo) circle (1.5cm);
+    \node[text=white] at (photo) {\small\bfseries Photo};
+  }
+  \draw[white, line width=2.5pt] (photo) circle (1.5cm);
+  \draw[warm, line width=1pt] (photo) circle (1.62cm);
+\end{tikzpicture}
+
+\vspace*{3.7cm}
+
+% ======================== PROFIL ========================
+\section{Profil}
+Étudiante finissante en action climatique à l'Université Laval, passionnée par l'engagement social et la mobilisation citoyenne. Je me démarque par ma créativité, mon sens de l'initiative, ma polyvalence et mon esprit d'analyse. Habiletés avancées en communication écrite, en animation de rencontres et d'ateliers, ainsi qu'en planification et coordination. Je recherche un poste dans la fonction publique ou le milieu communautaire.
+
+% ======================== ÉTUDES ========================
+\section{Études}
+\entree{Maîtrise professionnelle en action climatique}{Université Laval, Québec, Canada}{Déc. 2026 (prévue)}{}
+
+\vspace{3pt}
+\entree{Baccalauréat, double majeure en Community, Public Affairs and Policy Studies et Human Relations}{Université Concordia, Montréal, Québec}{2022}{}
+
+\vspace{3pt}
+\entree{Sciences humaines, profil Enjeux internationaux}{Cégep Limoilou, Québec, Canada}{2017}{}
+
+% ======================== COMPÉTENCES ========================
+\section{Compétences particulières}
+{\small\bfseries\color{dark}Langues}\quad\quad\ \
+\etiq{Français (bilingue)}\etiq{Anglais (bilingue)}\etiq{Espagnol (intermédiaire)}\\[5pt]
+{\small\bfseries\color{dark}Informatique}\quad
+\etiq{Suite Office (avancé)}\etiq{Canva (avancé)}\etiq{MS Project (intermédiaire)}\etiq{HTML (intermédiaire)}\etiq{R (intermédiaire)}\etiq{GitHub (intermédiaire)}\etiq{ArcGIS Pro (intermédiaire)}
+
+% ======================== EXPÉRIENCES ========================
+\section{Expériences pertinentes}
+\entree{Projet d'intervention de maîtrise}{Mesures d'adaptation aux vagues de chaleur, quartier Saint-Sauveur}{2026}{}
+\begin{itemize}
+  \item En partenariat avec la Direction de santé publique du CIUSSS de la Capitale-Nationale.
+\end{itemize}
+
+\vspace{4pt}
+\entree{Agente de liaison et de communication}{AGIR en santé mentale, Québec}{2024}{}
+\begin{itemize}
+  \item Communications, réseaux sociaux et infolettre.
+  \item Liaison avec les organismes membres et les partenaires communautaires et institutionnels.
+\end{itemize}
+
+\vspace{4pt}
+\entree{Assistante de projet}{Collectivité ZéN de Québec}{2023-2024}{}
+\begin{itemize}
+  \item Planification et animation d'ateliers collectifs sur la transition socioécologique à Québec.
+  \item Communications.
+\end{itemize}
+
+\vspace{4pt}
+\entree{Co-coordonnatrice des services communautaires}{Centre communautaire Douglas, Gaspé}{2023}{}
+\begin{itemize}
+  \item Soutien au fonctionnement interne du centre et aux comités citoyens.
+\end{itemize}
+
+\vspace{4pt}
+\entree{Coordonnatrice}{Rendez-vous Limoilou, Québec}{2022-2023}{}
+\begin{itemize}
+  \item Coordination d'une démarche collective en développement des communautés.
+\end{itemize}
+
+\vspace{4pt}
+\entree{Assistante à la coordonnatrice}{Centre Amal pour femmes, Montréal}{2021-2022}{}
+\begin{itemize}
+  \item Planification d'ateliers de formation pour femmes proches aidantes.
+  \item Soutien administratif.
+\end{itemize}
+
+\vspace{4pt}
+\entree{Responsable à la mobilisation}{Centre de ressources sur la non-violence, Montréal}{2021-2022}{}
+\begin{itemize}
+  \item Stratégie de campagne Églises-Refuges pour promouvoir la conversion d'églises en lieux de refuge face aux changements climatiques.
+\end{itemize}
+
+\vspace{4pt}
+\entree{Agente de services aux citoyens}{Service Canada, Passeport Canada, Montréal}{2019-2021}{}
+
+% ======================== IMPLICATION ========================
+\section{Implication}
+\entree{Présidente du conseil d'administration}{Coopérative d'habitation Les Jardins d'Alchémilles, Québec}{Depuis 2025}{}
+
+\vspace{4pt}
+\entree{Représentante de la maîtrise en action climatique}{Association lavalloise des étudiants gradués du département de géographie (ALEGG), Québec}{2025-2026}{}
+
+% ======================== BOURSES ========================
+\section{Bourses et distinctions}
+\entree{Bourse d'excellence à la maîtrise en action climatique}{}{2026}{}
+
+\vspace{3pt}
+\entree{Mention de distinction à l'obtention du baccalauréat}{Université Concordia}{2022}{}
+
+\vspace{3pt}
+\entree{Faculty of Arts \& Science Dean's List, Concordia}{GPA annuel de 3,75 ou plus}{2021}{}
+
+\vspace{3pt}
+\entree{Top 1\% Scholar, Faculty of Arts \& Science, Concordia}{}{2021}{}
+
+\end{document}
