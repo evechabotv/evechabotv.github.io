@@ -1,0 +1,185 @@
+---
+title: "Cadrer le conflit israélo-palestinien à la Chambre des communes"
+subtitle: "Projet de session — POL-6078"
+author: "Ève Chabot-Veilleux"
+date: "11 décembre 2026"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: flatly
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+# 1. Question de recherche et hypothèses
+
+## Question de recherche
+
+**Quels cadrages les principaux partis fédéraux privilégient-ils lorsqu'ils interviennent sur le conflit israélo-palestinien à la Chambre des communes, entre octobre 2023 et mars 2025 ?**
+
+La période analysée va du 7 octobre 2023 à la dissolution de la 44^e^ législature (mars 2025). Elle couvre une seule législature, ce qui assure une composition stable des partis.
+
+## Revue de littérature
+
+
+- **Cadre théorique.** Selon Entman (1993), cadrer consiste à sélectionner certains aspects d'une réalité et à les rendre plus saillants dans un discours. Le choix des acteurs et des enjeux nommés par un parti (le Hamas et les otages, ou les civils palestiniens) est donc un indicateur de son cadrage du conflit.
+- **Ce que dit la littérature.** Une recherche avec Consensus n'a pas permis de répertorier d'étude comparative directe des discours prononcés à la Chambre des communes par tous les principaux partis fédéraux sur le conflit israélo-palestinien. Ce qui a été trouvé permet toutefois d’apporter des pistes de réponse, surtout en fonction des positions exprimées sous les gouvernements conservateurs, en particulier celui de Stephen Harper, puis sous les Libéraux de Trudeau et Carney. Les conservateurs abordent généralement ce conflit sous l’angle de la sécurité d’Israël, des valeurs communes et de la lutte contre le terrorisme ; les libéraux emploient un vocabulaire plus équilibré et en mettant l'emphase sur des questions juridiques, tout en s’alignant souvent, sur le fond, sur des positions pro-israéliennes. Le NPD l’aborde davantage sous l’angle des droits des Palestiniens, du droit international et des colonies (Bakan et Abu-Laban, 2025, Collie, 2023, Dufresne et al., 2023, Halas, 2017, Muthukumar, 2025, Neve, 2025, Seligman, 2016, Wildeman, 2021,).
+- **Lacune.** La recherche dans Consensus n'a relevé aucune étude comparant directement les interventions de tous les grands partis fédéraux à la Chambre des communes sur ce conflit. Ce projet vise à combler en partie cette lacune.
+
+## Hypothèses
+En fonction de cette revue de littérature, j'émets les hypothèses suivantes:
+
+- **H1 :** Les conservateurs privilégient un cadrage sécuritaire, en mentionnant surtout le Hamas comme groupe terroriste, les otages israëliens et le droit d'Israël de se défendre.
+- **H2 :** Le NPD privilégie un cadrage humanitaire en mettant de l'avant la vie des Gazaouis, les civils à Gaza, l'importance d'un cessez-le-feu et la sévérité de la crise humanitaire.
+- **H3 :** Les libéraux se situent entre les deux, avec un penchant pour le cadrage sécuritaire.
+Concernant le Bloc québécois et le Parti vert, ma revue de littérature n'a pas permis de faire ressortir assez de mentions dans des articles scientifiques pour pouvoir émettre une hypothèse solide. J'ai choisi de ne pas inclure le Parti vert dans ce travail, puisqu'il ne compte qu'une seule députée. 
+
+## Outils utilisés
+
+
+- **Consensus :** Ce moteur de recherche d'articles scientifiques assisté par l'IA a été utilisé dans un premier temps pour préciser la question de recherche. Les requêtes sur Consensus ont été posées en anglais. Une première question sur l'Assemblée nationale n'a donné aucune littérature significative (soit comment les partis politiques représentés à l'Assemblée nationale du Québec ont-ils abordé le conflit israélo-palestinien au cours des vingt dernières années), ce qui m'a menée à reformuler ma question vers le Parlement fédéral, et à réduire la période couverte. Les réponses de Consensus m'ont permis d'identifier des tendances et des articles pertinents concernant ma question de recherche.
+- **Web of Science :** Avant de choisir définitivement une question de recherche et émettre des hypothèses, j'ai testé quelques combinaisons de mots-clés sur Web of Science, pour voir si d'autres sources non ciblées par Consensus ressortaient.
+- **Zotero :** Cet outil a été utilisé pour faciliter l'organisation des sources et produire les citations en format APA pour la bibliographie. Chaque source pertinente trouvée grâce à Consensus et Web of Science a été ajoutée à une collection Zotero grâce au connecteur sur Chrome. 
+
+# 2. Collecte de données
+
+## Outil choisi
+
+
+Pour collecter mes données, j'ai utilisé l'outil « Rechercher dans les publications » de la Chambre des communes, qui donne accès gratuitement au Hansard, c'est-à-dire la transcription officielle des débats. J'ai effectué toutes mes recherches dans le contenu français, en filtrant par parti politique et en limitant la période du 7 octobre 2023 à la dissolution de la 44^e^ législature en mars 2025. L'outil permet d'utiliser des opérateurs booléens (ET, OU, SAUF) et de chercher des expressions exactes, ce qui m'a permis de préciser chaque requête pour qu'elle capte le contexte du conflit israélo-palestinien plutôt que d'autres enjeux. Pour chaque requête et chaque parti, j'ai noté le nombre d'interventions trouvées dans un fichier CSV construit dans Excel.
+
+Avant la collecte, j'ai mené quelques tests pour valider mon dictionnaire. D'abord, j'ai constaté qu'une recherche sur « Hamas » seul donnait 73 interventions pour le NPD. En lisant les premiers résultats, j'ai cependant vu que le Hamas y était souvent mentionné seulement pour rappeler l'attaque du 7 octobre 2023. En combinant « Hamas ET terroriste », le nombre tombait à 35. J'ai donc retenu cette combinaison, qui correspond mieux à un cadrage sécuritaire. Ensuite, j'ai vérifié le chevauchement entre « Hamas ET terroriste » (110 interventions pour le PCC) et « terroriste ET Israël » (124 interventions). La requête combinant les trois termes donnait 86 résultats : environ 78 % des interventions de la première requête se retrouvaient dans la seconde. J'ai donc retiré « terroriste ET Israël » pour éviter de compter deux fois les mêmes interventions. J'ai aussi découvert que, contrairement à ce qu'indique le guide de l'usager, les expressions exactes ne fonctionnent qu'avec des guillemets droits (" ") et non avec des guillemets français (« »). Enfin, j'ai testé l'expression "sécurité d'Israël", mais elle n'apparaissait que dans 6 interventions sur toute la période, tous partis confondus. Je l'ai donc écartée, car elle était trop rare pour être significative.
+En lisant les premiers résultats de la requête « Palestiniens OU Palestiniennes » pour le PCC, j'ai constaté que ces termes apparaissaient souvent dans un contexte sécuritaire, par exemple pour dénoncer des manifestations propalestiniennes ou des organisations jugées terroristes. Comme « Israël » seul, « Palestiniens » désigne un acteur plutôt qu'un cadrage. J'ai donc retiré cette requête du dictionnaire.
+
+## Démarche
+
+1. J'ai construit un dictionnaire de deux cadrages de quatre mots chacun, à partir de la revue de littérature : 
+
+**Cadrage sécuritaire**: Hamas ET terroriste; otages ET Israël; "droit de se défendre" ET Israël; antisémitisme ET Israël.
+
+**Cadrage humanitaire**: Gazaouis; civils ET Gaza; humanitaire ET Gaza; cessez-le-feu ET Gaza.
+
+2. Pour chacune des 8 combinaisons de mots et chacun des 4 partis (PCC, PLC, NPD, Bloc québécois), j'ai lancé une recherche dans les Débats de la Chambre, limitée à la période d'octobre 2023 à mars 2025. 
+3. J'ai noté le nombre de résultats de chaque recherche (32 recherches au total) dans le fichier `data/mentions.csv`.
+
+```{r donnees}
+# Lire le fichier (Excel en français sépare les colonnes par des points-virgules)
+mentions <- read.csv2("data/mentions.csv", fileEncoding = "latin1")
+
+# Afficher les premières lignes pour vérifier que la lecture a fonctionné
+head(mentions, 10)
+```
+
+# 3. Analyse et visualisation des données
+
+## Outil utilisé
+
+J'ai utilisé le langage R dans l'environnement Positron, avec deux packages : dplyr pour les calculs et ggplot2 pour les graphiques. Le document lui-même est rédigé en R Markdown, ce qui réunit dans un seul fichier le texte, le code et les résultats. Comme les partis n'ont pas le même nombre de députés, j'ai calculé pour chaque parti la part de ses mentions qui relève de chaque cadrage, plutôt que de comparer des nombres bruts. J'ai utilisé Claude (Anthropic) pour m'aider à écrire le code. Je l'ai exécuté ligne par ligne dans Positron pour comprendre chaque étape, et j'ai validé les résultats en refaisant à la main, dans Excel, l'addition des mentions d'un parti pour la comparer au tableau produit par R.
+Lors du premier rendu, le code a produit une erreur parce que le nom d'une colonne ne correspondait pas à celui du fichier CSV ; je l'ai corrigé avec l'aide de Claude Code dans Positron.
+
+```{r packages}
+library(dplyr)    # pour manipuler les données
+library(ggplot2)  # pour les graphiques
+```
+
+## Part de chaque cadrage, par parti
+
+Comme les partis n'ont pas le même nombre de députés, je ne compare pas les nombres bruts de mentions. Je calcule plutôt, à l'intérieur de chaque parti, la part des mentions qui appartient à chaque cadrage.
+
+```{r calcul}
+par_cadrage <- mentions %>%
+  group_by(parti, cadrage) %>%      # un groupe par parti et par cadrage
+  summarise(n = sum(n)) %>%         # additionner les mentions des 4 mots
+  group_by(parti) %>%               # regrouper par parti seulement
+  mutate(part = n / sum(n))         # part de chaque cadrage dans le parti
+
+par_cadrage
+```
+
+```{r graphique-cadrage, fig.width = 8, fig.height = 5}
+ggplot(par_cadrage, aes(x = parti, y = part, fill = cadrage)) +
+  geom_col() +                                    # barres empilées
+  scale_y_continuous(labels = scales::percent) +  # axe en pourcentages
+  labs(title = "Cadrage du conflit israélo-palestinien selon le parti",
+       subtitle = "Chambre des communes, oct. 2023 à mars 2025",
+       x = "Parti", y = "Part des mentions du parti", fill = "Cadrage") +
+  theme_minimal()
+
+# Sauvegarder le graphique dans le dossier images
+ggsave("images/cadrage_par_parti.png", width = 8, height = 5)
+```
+
+
+## Détail par mot
+
+```{r graphique-mots, fig.width = 9, fig.height = 6}
+par_mot <- mentions %>%
+  group_by(parti) %>%
+  mutate(part = n / sum(n))         # part de chaque mot dans le parti
+
+ggplot(par_mot, aes(x = part, y = mots, fill = cadrage)) +
+  geom_col() +
+  facet_wrap(~ parti, nrow = 1) +                 # un petit graphique par parti
+  scale_x_continuous(labels = scales::percent) +
+  labs(title = "Mots employés par chaque parti",
+       x = "Part des mentions du parti", y = NULL, fill = "Cadrage") +
+  theme_minimal()
+
+ggsave("images/mots_par_parti.png", width = 9, height = 6)
+```
+
+
+## Résultats
+
+Les résultats confirment en grande partie les hypothèses. Le PCC se distingue nettement des autres partis : environ 75 % de ses mentions relèvent du cadrage sécuritaire, ce qui confirme H1. La requête « Hamas ET terroriste » représente à elle seule environ le tiers de ses mentions, alors que les termes humanitaires comme « Gazaouis » et « cessez-le-feu ET Gaza » y sont presque absents.
+
+Le NPD privilégie le cadrage humanitaire, avec environ 68 % de ses mentions, ce qui confirme H2. « civils ET Gaza » et « cessez-le-feu ET Gaza » dominent son discours, et il n'emploie jamais l'expression « droit de se défendre » en lien avec Israël.
+
+H3 n'est que partiellement confirmée. Les libéraux se situent bien entre le PCC et le NPD, mais contrairement à mon hypothèse, ils penchent vers le cadrage humanitaire : environ 58 % de leurs mentions, contre 42 % pour le cadrage sécuritaire.
+
+Le résultat le plus surprenant concerne le Bloc québécois, pour lequel je n'avais pas formulé d'hypothèse. C'est le parti dont le discours est le plus humanitaire, avec environ 72 % de ses mentions, porté surtout par « humanitaire ET Gaza » et « civils ET Gaza ». Ce résultat ouvre une piste pour une recherche future, la littérature consultée portant peu sur la position du Bloc.
+
+Enfin, « Gazaouis » est rare chez tous les partis. Comme expliqué dans les limites, ce terme est parfois employé dans un cadrage sécuritaire, ce qui renforce plutôt la robustesse des écarts observés.
+
+# 4. Discussion
+
+## Choix des outils
+
+<!-- À COMPLÉTER : relier chaque outil aux critères vus en classe. Pistes : -->
+
+- **Accessibilité :** Tous les outils de collecte et d'analyse sont gratuits. Le Hansard est en libre accès, et R et Positron sont des logiciels libres. N'importe qui peut donc reproduire ce travail sans abonnement. Consensus et Web of Science sont moins accessibles : le premier limite certaines fonctions à la version payante, et le second exige un accès institutionnel, que j'ai obtenu par l'Université Laval.
+- **Communauté d'utilisateurs et popularité :** R et ggplot2 sont très utilisés en science politique. Leur vaste communauté offre une documentation abondante, ce qui m'a aidée à comprendre et à corriger mon code.
+- **Compatibilité :** Le format CSV permet de passer facilement d'un outil à l'autre : les données saisies dans Excel sont lues directement par R. Zotero s'intègre au navigateur grâce à son connecteur et produit les références en format APA.
+- **Transparence et réplicabilité :** Mes données brutes, mon code et ce document sont déposés dans mon dépôt GitHub. Quiconque peut refaire les 32 recherches dans le Hansard et obtenir les mêmes graphiques. C'est l'avantage principal de R Markdown par rapport à un logiciel « pointer-cliquer » : chaque étape de l'analyse est écrite et vérifiable.
+- **Adaptabilité et flexibilité :** Le dictionnaire peut être enrichi ou modifié, et l'analyse se refait automatiquement à partir du nouveau fichier CSV. J'ai d'ailleurs modifié plusieurs requêtes en cours de collecte à la suite de mes tests, sans avoir à changer le code.
+- **Valeurs et besoins :** Dans la mesure du possible, mes choix ont été guidés par les principes de la science ouverte : privilégier des outils gratuits et des données publiques, et rendre chaque étape vérifiable. Cela explique aussi mon regard critique sur les outils d'IA. Consensus fonctionne comme une boîte noire : il est difficile de savoir comment il sélectionne et résume les articles, et sa page de résultats n'était pas entièrement lisible hors du site. Je l'ai donc utilisé pour repérer des pistes, que j'ai ensuite vérifiées dans les articles eux-mêmes et dans Web of Science. Pour la même raison, j'ai utilisé l'IA pour m'aider à écrire mon code, mais j'ai exécuté et validé chaque étape moi-même.
+
+## Limites
+
+- Le comptage de mots ne capte pas le sens : un député peut nommer le Hamas pour critiquer le gouvernement israélien, ou parler de « civils » israéliens. Le dictionnaire réduit cette limite sans l'éliminer.
+- Le comptage par dictionnaire ne capte pas le sens dans lequel un mot est employé. La lecture des résultats a montré que les mots « Gazaouis » et « civils ET Gaza », notamment, sont parfois utilisés dans un cadrage sécuritaire. Par exemple, les 4 mentions du PCC de « Gazaouis » expriment des craintes liées à l'accueil de réfugiés gazaouis en raison d'une possible affiliation avec le Hamas. De même, la requête « otages ET Israël » capte certaines interventions du NPD qui relèvent plutôt d'un cadrage humanitaire, par exemple dans cette intervention d'Heather McPherson :
+
+  > Depuis un an, notre parti demande au gouvernement canadien de ne ménager aucun effort pour obtenir un cessez-le-feu, pour mettre en œuvre un véritable embargo sur les armes, pour assurer la sécurité des Palestiniens et le retour des otages, pour désamorcer la crise et pour sauver la vie de tant de gens, notamment des enfants et des personnes vulnérables. Je pense notamment aux Palestiniens de Gaza, qui subissent les conséquences de l'inaction politique et de la trahison du droit international. (Chambre des communes du Canada, 2024)
+
+  Ces deux biais vont dans le même sens : ils rapprochent les partis l'un de l'autre et réduisent l'écart mesuré entre eux. Mes résultats sous-estiment donc probablement les différences de cadrage réelles. Une analyse plus fine nécessiterait de lire et de coder manuellement chaque intervention, ce qui dépassait le cadre de ce travail.
+- Certains mots (« humanitaire », « terroriste ») peuvent apparaître dans des interventions sur d'autres enjeux.
+- L'outil compte des interventions contenant le mot, et non le nombre d'occurrences du mot.
+- Le parcours de recherche lui-même a illustré le cycle hypothético-déductif : la première question, portant sur l'Assemblée nationale (contexte québécois) a été abandonnée faute de littérature, puis la méthode est passée à un dictionnaire de cadrages pour mieux tenir compte du contexte.
+
+# Références
+- Bakan, A. B., & Abu-Laban, Y. (2025). Still ‘standing with’ Israel? : Canadian foreign policy and the legacy of Stephen Harper. *International Journal, 80*(2), 246‑266. https://doi.org/10.1177/00207020251334988
+- Chambre des communes du Canada. (2024). Débats (Hansard) no 346—1 octobre 2024 (44-1). https://www.noscommunes.ca/documentviewer/fr/44-1/chambre/seance-346/debats#Int-12894860
+- Chambre des communes du Canada. (2023-2025). Débats de la Chambre des communes (Hansard), 44^e^ législature, 1^re^ session [Base de données]. Consulté le 11 décembre 2026, à l'adresse https://www.noscommunes.ca/PublicationSearch/fr/?View=D&Item=&ParlSes=44-1&oob=&Topic=&Proc=&Per=&Prov=&Cauc=&Text=&RPP=15&order=&targetLang=&SBS=0&MRR=2000000&Page=1&PubType=37  
+- Chambre des communes du Canada. (s. d.). *Guide de l’utilisateur sur la recherche dans les publications et Foire aux questions (FAQ)*. Consulté 11 décembre 2026, à l’adresse https://www.noscommunes.ca/UserGuide/PublicationSearch/UserGuide-f.html#faq
+- Collie, J. (2023). Left, but how left? Analyzing the foreign policy of the New Democratic Party of Canada. *International Journal, 78*(1‑2), 193‑211. https://doi.org/10.1177/00207020231178922
+- Dufresne, Y., Levin, J., Paquin, J., & Rancourt, M.-A. (2023). Israel : A novel wedge issue in Canadian electoral politics. *Politics and Religion, 16*(4), 549‑566. https://doi.org/10.1017/S1755048323000147
+- Entman, R. M. (1993). Framing: Toward Clarification of a Fractured Paradigm. *Journal of Communication*, 43(4), 51-58.
+- Halas, G. (2017). *Securing the Economy and Economizing Security : An Analysis of Material Influences Underpinning Canada’s Position on the Israel-Palestine Conflict* [Carleton University]. https://doi.org/10.22215/etd/2017-11951
+Muthukumar, J. (2025). A balancing act : Canada’s multilateral engagement in the Israel–Palestine conflict. *Canadian Foreign Policy Journal, 31*(2), 292‑316. https://doi.org/10.1080/11926422.2025.2545256
+- Neve, A. (2025). Israel/Palestine and Canada’s Empty Support for International law. *International Journal, 80*(2), 323‑336. https://doi.org/10.1177/00207020251338184
+- Seligman, S. (2016). Canada and the United Nations General Assembly (1994–2015) : Continuity and change under the Liberals and Conservatives. *Canadian Foreign Policy Journal, 22*(3), 276‑315. https://doi.org/10.1080/11926422.2016.1235595
+- Wildeman, J. (2021). Assessing Canada’s foreign policy approach to the Palestinians and Israeli-Palestinian peacebuilding, 1979–2019. *Canadian Foreign Policy Journal, 27*(1), 62‑80. https://doi.org/10.1080/11926422.2020.1850488
+
