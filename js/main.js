@@ -227,7 +227,7 @@
       media.appendChild(thumb);
       title.textContent = work.querySelector(".work-title").textContent;
       meta.textContent = work.querySelector(".work-meta").textContent;
-      desc.textContent = work.querySelector(".work-desc").textContent;
+      desc.innerHTML = work.querySelector(".work-desc").innerHTML; // keep links clickable
       role.textContent = work.getAttribute("data-role") || "";
       count.textContent = (index + 1) + " / " + list.length;
     }
